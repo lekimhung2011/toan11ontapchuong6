@@ -1,0 +1,6 @@
+{
+  "name": "Ôn tập Chương VI – Toán 11",
+  "description": "Ứng dụng ôn tập song ngữ Việt–Anh Bài tập cuối chương VI (Toán 11 KNTT, tập hai, trang 25–26): hàm số mũ, hàm số lôgarit, phương trình và bất phương trình, phòng thí nghiệm tương tác, từ vựng IPA và gia sư AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
